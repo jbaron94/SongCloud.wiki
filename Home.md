@@ -4,3 +4,5 @@ Welcome to the SongCloud wiki!
 
 [Features List](https://github.com/jbaron94/SongCloud/wiki/Features-List)
 
+[Redux State Shape](https://github.com/jbaron94/SongCloud/wiki/Redux-State-Shape)
+
