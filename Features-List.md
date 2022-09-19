@@ -8,11 +8,11 @@
 <li>Remove a song from the database</li>
 </ul>
 
-   # **User Pages**
+   # **Playlists**
 
 <ul>
-<li>Create a User Page when a user is added to the database</li>
-<li>Get a User Page based on a unique User ID</>
-<li>Update a User's songs, albums, playlists, profile picture, or display settings on their User Page</li>
-<li>Remove a User page when a User is removed from the database</li>
+<li>Create a Playlist with a unique artist ID and add Songs to User Playlists</li>
+<li>Get a Playlist based on a unique User ID or get a song based a\on a unique Playlist ID</>
+<li>Update a User's Playlists or the songs within the Playlist</li>
+<li>Remove a Playlist or song within a playlist from the database</li>
 </ul>
